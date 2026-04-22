@@ -1,0 +1,21 @@
+# Core Dependencies
+PyQt5==5.15.9
+PyQt5-sip==12.12.1
+
+# Bluetooth Operations
+pybluez==0.23
+bleak==0.21.1
+
+# Data Processing & Logging
+pandas==2.0.3
+colorlog==6.7.0
+
+# Reporting
+reportlab==4.0.4
+matplotlib==3.7.2
+
+# System Utilities
+python-nmap==0.7.1
+psutil==5.9.5
+
+# Note: System package 'bluez' required - install via: sudo apt install bluez bluez-tools

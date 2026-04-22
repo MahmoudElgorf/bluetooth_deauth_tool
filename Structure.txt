@@ -1,0 +1,27 @@
+bluetooth_deauth_tool/
+│
+├── src/
+│   ├── __init__.py
+│   ├── main.py                 # Main application entry point
+│   ├── scanner.py              # Bluetooth device scanning module
+│   ├── attacker.py             # Attack execution module
+│   ├── logger.py               # Logging and reporting module
+│   └── utils.py                # Utility functions
+│
+├── gui/
+│   ├── __init__.py
+│   ├── main_window.py          # PyQt5 main window
+│   ├── scanner_widget.py       # Device scanning interface
+│   ├── attack_widget.py        # Attack control interface
+│   ├── logs_widget.py          # Logs display interface
+│   └── resources/
+│       ├── bluetooth_logo.png  # Custom Bluetooth logo
+│       ├── bluetooth_icon.ico  # Application icon
+│       └── styles.qss          # Qt Stylesheet
+│
+├── logs/                       # Attack logs directory
+├── reports/                    # Generated reports directory
+├── requirements.txt
+├── install.sh
+├── README.md
+└── setup.py

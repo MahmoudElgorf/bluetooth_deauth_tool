@@ -1,0 +1,219 @@
+/* Bluetooth Deauthentication Tool - Professional Blue Theme */
+/* University Graduation Project */
+
+/* Main Window */
+QMainWindow {
+    background-color: #0A1628;
+    font-family: 'Segoe UI', 'Montserrat', sans-serif;
+}
+
+/* Central Widget */
+QWidget#centralWidget {
+    background-color: #0A1628;
+}
+
+/* Header / Title Bar */
+QWidget#headerWidget {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #003366, stop:1 #0066CC);
+    border-radius: 10px;
+    margin: 5px;
+}
+
+QLabel#titleLabel {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+QLabel#subtitleLabel {
+    color: #AAD4FF;
+    font-size: 12px;
+    padding: 5px;
+}
+
+/* Logo Container */
+QLabel#logoLabel {
+    background-color: transparent;
+    border: none;
+}
+
+/* Tab Widget */
+QTabWidget::pane {
+    background-color: #0F1A2F;
+    border: 1px solid #1E3A5F;
+    border-radius: 8px;
+}
+
+QTabWidget::tab-bar {
+    alignment: center;
+}
+
+QTabBar::tab {
+    background-color: #0F1A2F;
+    color: #AAD4FF;
+    padding: 12px 24px;
+    margin: 2px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QTabBar::tab:selected {
+    background-color: #0066CC;
+    color: white;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #1E3A5F;
+}
+
+/* Group Boxes */
+QGroupBox {
+    color: #00AAFF;
+    font-weight: bold;
+    border: 2px solid #1E3A5F;
+    border-radius: 8px;
+    margin-top: 12px;
+    padding-top: 10px;
+    background-color: #0F1A2F;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 8px 0 8px;
+    color: #00AAFF;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #0066CC;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+QPushButton:hover {
+    background-color: #0088FF;
+}
+
+QPushButton:pressed {
+    background-color: #004499;
+}
+
+QPushButton:disabled {
+    background-color: #3A5A7A;
+    color: #8AAACC;
+}
+
+QPushButton#stopButton {
+    background-color: #CC3300;
+}
+
+QPushButton#stopButton:hover {
+    background-color: #FF4400;
+}
+
+/* Table Views */
+QTableView {
+    background-color: #0F1A2F;
+    alternate-background-color: #16243E;
+    color: #E0E0E0;
+    gridline-color: #1E3A5F;
+    border: 1px solid #1E3A5F;
+    border-radius: 6px;
+    selection-background-color: #0066CC;
+}
+
+QHeaderView::section {
+    background-color: #1E3A5F;
+    color: #00AAFF;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+}
+
+/* Progress Bar */
+QProgressBar {
+    border: 1px solid #1E3A5F;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #0F1A2F;
+}
+
+QProgressBar::chunk {
+    background-color: #0066CC;
+    border-radius: 4px;
+}
+
+/* Line Edits */
+QLineEdit, QSpinBox, QComboBox {
+    background-color: #0F1A2F;
+    color: #E0E0E0;
+    border: 1px solid #1E3A5F;
+    border-radius: 4px;
+    padding: 6px;
+    font-size: 12px;
+}
+
+QLineEdit:focus, QSpinBox:focus, QComboBox:focus {
+    border: 1px solid #0066CC;
+}
+
+/* Text Edit / Log Area */
+QTextEdit {
+    background-color: #0A1220;
+    color: #AAD4FF;
+    border: 1px solid #1E3A5F;
+    border-radius: 6px;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 11px;
+}
+
+/* Status Bar */
+QStatusBar {
+    background-color: #0F1A2F;
+    color: #AAD4FF;
+}
+
+QStatusBar::item {
+    border: none;
+}
+
+/* Scroll Bars */
+QScrollBar:vertical {
+    background-color: #0F1A2F;
+    width: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #1E3A5F;
+    border-radius: 6px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #0066CC;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+}
+
+/* Tooltips */
+QToolTip {
+    background-color: #0A1220;
+    color: #00AAFF;
+    border: 1px solid #0066CC;
+    padding: 5px;
+    font-size: 11px;
+}
